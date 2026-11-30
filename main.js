@@ -106,7 +106,17 @@
       { src: 'public/assets/new-photos/kORR Hospital edited-49.jpg' },
       { src: 'public/assets/new-photos/kORR Hospital edited-53.jpg' },
       { src: 'public/assets/new-photos/kORR Hospital edited-64.jpg' },
-      { src: 'public/assets/new-photos/kORR Hospital edited-72.jpg' }
+      { src: 'public/assets/new-photos/kORR Hospital edited-72.jpg' },
+      { src: 'images/1756282462241.jpg' },
+      { src: 'images/1756313565628.jpg' },
+      { src: 'images/1756313567945.jpg' },
+      { src: 'images/1756313569353.jpg' },
+      { src: 'images/IMG_6930.jpg' },
+      { src: 'images/IMG_6935.jpg' },
+      { src: 'images/_83A2488.jpg' },
+      { src: 'images/_83A2500.jpg' },
+      { src: 'images/_83A2511.jpg' },
+      { src: 'images/_83A2586.jpg' }
     ];
 
     /* ───────────────────────────────────────
