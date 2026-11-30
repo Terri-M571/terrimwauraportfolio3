@@ -39,7 +39,24 @@
       { src: 'public/assets/new-graphic-design/Carousel Assana Gnoussiado Akoyiki - 01.jpg' },
       { src: 'public/assets/new-graphic-design/Carousel Assana Gnoussiado Akoyiki - 02.jpg' },
       { src: 'public/assets/new-graphic-design/Carousel Assana Gnoussiado Akoyiki - 03.jpg' },
-      { src: 'public/assets/new-graphic-design/Uganda.jpg' }
+      { src: 'public/assets/new-graphic-design/Uganda.jpg' },
+      { src: 'public/assets/new-graphic-design/CAMPUS-TOUR-POSTER.jpg' },
+      { src: 'public/assets/new-graphic-design/FAFF-coming-soon-poster.jpg' },
+      { src: 'public/assets/new-graphic-design/FAFF-Poster-Kakuma.jpg' },
+      { src: 'public/assets/new-graphic-design/FAFF-Poster-sample-222.jpg' },
+      { src: 'public/assets/new-graphic-design/GGF certificates.jpg' },
+      { src: 'public/assets/new-graphic-design/Girl Shine Certificate.jpg' },
+      { src: 'public/assets/new-graphic-design/Invite-Poster-with-photos.jpg' },
+      { src: 'public/assets/new-graphic-design/Jwanesh.jpg' },
+      { src: 'public/assets/new-graphic-design/Kakuma Certificate.jpg' },
+      { src: 'public/assets/new-graphic-design/Lydia .png' },
+      { src: 'public/assets/new-graphic-design/NRD graphic.jpg' },
+      { src: 'public/assets/new-graphic-design/ORF certificate.jpg' },
+      { src: 'public/assets/new-graphic-design/Ozone-Layer-Poster.gif' },
+      { src: 'public/assets/new-graphic-design/RL poster.png' },
+      { src: 'public/assets/new-graphic-design/WhatsApp Image 2026-07-06 at 16.14.25.jpeg' },
+      { src: 'public/assets/new-graphic-design/World Maritime day.jpg' },
+      { src: 'public/assets/new-graphic-design/World Teachers Day.png' }
     ];
 
     const brandImages = [
