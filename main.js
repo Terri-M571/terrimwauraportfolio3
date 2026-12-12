@@ -124,9 +124,13 @@
     ─────────────────────────────────────── */
     let lbSet = [], lbIdx = 0;
     function openLB(images, idx) {
+      const lightbox = document.getElementById('lightbox');
+      if (!lightbox.classList.contains('open')) {
+        history.pushState({ portfolioLightbox: true }, '', window.location.href);
+      }
       lbSet = images; lbIdx = idx;
       showLB();
-      document.getElementById('lightbox').classList.add('open');
+      lightbox.classList.add('open');
       document.body.style.overflow = 'hidden';
     }
     function showLB() {
@@ -139,10 +143,25 @@
       lbIdx = (lbIdx + dir + lbSet.length) % lbSet.length;
       showLB();
     }
-    function closeLB() {
-      document.getElementById('lightbox').classList.remove('open');
+    function closeLB(fromHistory = false) {
+      const lightbox = document.getElementById('lightbox');
+      const wasOpen = lightbox.classList.contains('open');
+      lightbox.classList.remove('open');
       document.body.style.overflow = '';
+      if (wasOpen && !fromHistory && history.state && history.state.portfolioLightbox) {
+        history.back();
+      }
     }
+    window.addEventListener('popstate', event => {
+      const lightbox = document.getElementById('lightbox');
+      if (event.state && event.state.portfolioLightbox && lbSet.length) {
+        showLB();
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      } else if (lightbox.classList.contains('open')) {
+        closeLB(true);
+      }
+    });
     document.getElementById('lightbox').addEventListener('click', function(e) {
       if (e.target === this) closeLB();
     });
